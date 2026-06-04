@@ -1,0 +1,7 @@
+# Cookiecutter temp output
+*.py[cod]
+__pycache__/
+.venv/
+
+# OS
+.DS_Store

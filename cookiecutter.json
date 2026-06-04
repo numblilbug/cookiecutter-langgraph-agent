@@ -1,0 +1,10 @@
+{
+  "project_name": "My Assistant",
+  "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '-').replace('_', '-') }}",
+  "package_name": "{{ cookiecutter.project_slug.replace('-', '_') }}",
+  "description": "AI assistant built with LangGraph",
+  "python_version": "3.11",
+  "_copy_without_render": [
+    ".env.example"
+  ]
+}
